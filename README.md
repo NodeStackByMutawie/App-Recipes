@@ -1,4 +1,5 @@
 
+
 # 🍽️ App Recipes
 
 A responsive recipe web application built with **HTML, CSS, JavaScript, and Bootstrap 5**.  
@@ -59,3 +60,6 @@ Open the project folder:
 
 cd App-Recipes
 Open index.html in your browser.
+=======
+# App-Recipes
+>>>>>>> fe44d4dffdd93dc5a08de1ba921d59190f851154
